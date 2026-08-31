@@ -34,7 +34,7 @@
 #include "G4SystemOfUnits.hh"
 
 G4VDNAModel::G4VDNAModel(const G4String& nam, const G4String& applyToMaterial)
-  : G4VEmModel(nam), fStringOfMaterials(applyToMaterial)
+  : G4VEmModel(nam), fStringOfMaterials(applyToMaterial), fName(nam)
 {}
 
 G4VDNAModel::~G4VDNAModel() = default;
